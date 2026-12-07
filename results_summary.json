@@ -1,0 +1,21 @@
+{
+  "seed": 12413033,
+  "n_sites": 36,
+  "n_site_months": 2160,
+  "total_fatalities": 129,
+  "total_serious_injuries": 2244,
+  "total_severe_casualties": 2373,
+  "total_pedestrian_crossings": 85844222,
+  "did": {
+    "IRR": 0.9451509388427836,
+    "change_pct": -5.484906115721644,
+    "CI_low_IRR": 0.7828619070958356,
+    "CI_high_IRR": 1.1410828513923834,
+    "p_value": 0.5572790062432302
+  },
+  "anova_F": 0.6165256324863924,
+  "anova_p": 0.6540098066192414,
+  "chi_square": 14.510204081632654,
+  "chi_square_p": 0.06939874478617161,
+  "pearson_r": 0.9646149353661737
+}
